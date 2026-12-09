@@ -1,0 +1,97 @@
+symptoms,condition
+sneezing runny nose mild cough sore throat,Common Cold
+blocked nose sneezing nasal discharge,Common Cold
+runny nose cough throat irritation,Common Cold
+nasal congestion sneezing headache,Common Cold
+sore throat sneezing coughing,Common Cold
+watery nose nasal congestion mild fever,Common Cold
+frequent sneezing runny nose,Common Cold
+mild cough blocked nose and low fever,Common Cold
+fever chills body aches fatigue,Flu-like Illness
+high temperature headache muscle pain,Flu-like Illness
+fever weakness chills tiredness,Flu-like Illness
+body pain fever headache,Flu-like Illness
+chills muscle aches fever,Flu-like Illness
+fever tiredness sweating headache,Flu-like Illness
+weakness body aches chills,Flu-like Illness
+fever headache body discomfort,Flu-like Illness
+sneezing itchy eyes runny nose,Allergic Rhinitis
+watery eyes nasal itching sneezing,Allergic Rhinitis
+itchy nose sneezing watery eyes,Allergic Rhinitis
+runny nose itchy throat sneezing,Allergic Rhinitis
+nasal irritation watery eyes,Allergic Rhinitis
+frequent sneezing itchy nose,Allergic Rhinitis
+clear nasal discharge itchy eyes,Allergic Rhinitis
+itchy throat nasal congestion,Allergic Rhinitis
+severe headache nausea light sensitivity,Migraine
+one sided headache vomiting,Migraine
+throbbing head pain nausea dizziness,Migraine
+headache sound light sensitivity,Migraine
+intense headache nausea visual disturbance,Migraine
+pulsating headache light sensitivity,Migraine
+head pain nausea vomiting,Migraine
+severe headache light sensitivity,Migraine
+head pressure neck tension headache,Tension Headache
+tight feeling around head neck pain,Tension Headache
+forehead pressure shoulder tension,Tension Headache
+dull headache neck stiffness,Tension Headache
+pressure around forehead temples,Tension Headache
+head discomfort tight neck muscles,Tension Headache
+mild headache shoulder tightness,Tension Headache
+head pressure neck discomfort,Tension Headache
+diarrhea nausea stomach cramps vomiting,Gastroenteritis
+loose stools abdominal pain nausea,Gastroenteritis
+vomiting diarrhea stomach discomfort,Gastroenteritis
+stomach cramps frequent loose motions,Gastroenteritis
+nausea abdominal cramps diarrhea,Gastroenteritis
+upset stomach vomiting loose stools,Gastroenteritis
+abdominal pain frequent diarrhea and fever,Gastroenteritis
+fever stomach discomfort vomiting cramps,Gastroenteritis
+heartburn sour taste chest discomfort,Acid Reflux
+burning sensation chest after meals,Acid Reflux
+acid taste mouth throat irritation,Acid Reflux
+stomach acid rising chest burning,Acid Reflux
+heartburn after eating sour burps,Acid Reflux
+upper stomach burning acid taste,Acid Reflux
+throat irritation acid reflux,Acid Reflux
+burning chest discomfort after food,Acid Reflux
+itchy skin redness skin rash,Dermatitis
+dry skin itching irritation,Dermatitis
+red patches itchy skin inflammation,Dermatitis
+skin irritation redness dryness,Dermatitis
+itchy rash flaky skin,Dermatitis
+redness itching skin discomfort,Dermatitis
+dry irritated skin red patches,Dermatitis
+skin rash itching inflammation,Dermatitis
+burning urination frequent urination,Urinary Tract Infection
+pain during urination urinary urgency,Urinary Tract Infection
+frequent urge urinate discomfort,Urinary Tract Infection
+burning sensation passing urine,Urinary Tract Infection
+urinary frequency lower abdominal discomfort,Urinary Tract Infection
+painful urination frequent bathroom visits,Urinary Tract Infection
+urinary urgency burning sensation,Urinary Tract Infection
+frequent urination pelvic discomfort,Urinary Tract Infection
+red eyes itching watery discharge,Conjunctivitis
+eye redness irritation tearing,Conjunctivitis
+itchy eyes sticky discharge,Conjunctivitis
+redness eyes eye irritation,Conjunctivitis
+watery eyes redness discomfort,Conjunctivitis
+eye itching redness discharge,Conjunctivitis
+irritated red eyes excessive tearing,Conjunctivitis
+eye redness sticky eyelid discharge,Conjunctivitis
+facial pressure nasal congestion headache,Sinusitis
+blocked nose facial pain pressure,Sinusitis
+sinus pressure headache congestion,Sinusitis
+facial discomfort runny nose headache,Sinusitis
+nasal blockage forehead pressure,Sinusitis
+headache facial tenderness stuffy nose,Sinusitis
+congestion pressure around cheeks and fever,Sinusitis
+nasal congestion facial discomfort and fever,Sinusitis
+muscle pain tenderness stiffness,Muscle Strain
+pain after physical activity muscle soreness,Muscle Strain
+localized muscle pain swelling,Muscle Strain
+muscle tightness movement discomfort,Muscle Strain
+sore muscles tenderness after exercise,Muscle Strain
+muscle stiffness pain during movement,Muscle Strain
+localized pain muscle tenderness,Muscle Strain
+muscle soreness restricted movement,Muscle Strain
