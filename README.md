@@ -151,7 +151,25 @@ Execute the test suite:
 ```bash
 python -m pytest -v
 ```
+## Example Input and Output
 
+### Sample Input
+
+```text
+fever, headache, body aches, fatigue
+```
+
+### Sample Prediction Output
+
+| Rank | Suggested Condition | Model Score |
+|---|---|---:|
+| 1 | Flu-like Illness | 28.91% |
+| 2 | Migraine | 7.61% |
+| 3 | Sinusitis | 7.07% |
+
+The application displays the three highest-scoring conditions returned by the Logistic Regression classifier.
+
+**Note:** These scores represent classifier outputs. They are not calibrated medical probabilities and should not be interpreted as the likelihood of having a particular disease. The application is for educational demonstration only.
 ## Application Screenshots
 
 ### Home Page
@@ -201,3 +219,43 @@ HealthTrack AI is developed for educational and demonstration purposes only. It 
 ---
 
 **Developed as a Machine Learning Project – HealthTrack AI**
+
+## AI Usage Disclosure
+
+### AI Tools Used
+
+**ChatGPT (OpenAI)** was used as an AI-assisted development tool during this project.
+
+### Areas Where AI Assistance Was Used
+
+- Project planning and implementation guidance.
+- Reviewing Python code and suggesting improvements.
+- Understanding TF-IDF vectorization and Logistic Regression.
+- Debugging assistance and error-handling suggestions.
+- Reviewing automated tests.
+- Preparing project documentation and README content.
+
+### Developer Contributions
+
+The developer:
+- Developed and organized the project files.
+- Implemented the Streamlit application and machine learning workflow.
+- Executed the application and tested its functionality.
+- Reviewed AI-generated suggestions and applied relevant changes.
+- Verified the prediction functionality and automated tests.
+
+### Verification
+
+The project was tested using:
+
+```bash
+python -m pytest -v
+```
+
+**Test result:** 2 tests passed.
+
+The Streamlit application was also launched locally and its functionality was checked.
+
+### Transparency
+
+AI tools supported the development process. Their suggestions were reviewed and verified against the actual project implementation. The developer is responsible for understanding, maintaining, and explaining the submitted code.
